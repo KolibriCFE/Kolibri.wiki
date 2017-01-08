@@ -1,0 +1,1 @@
+`mysql -u root -p kolibri < /var/www/Kolibri/schema/kolibri.sql`
